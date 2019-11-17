@@ -9,7 +9,7 @@
 [[images/overview.png]]
 
 ## Adding more rules
-This tool is best used from Visual Studio directly, as a powerful to simply refactor code by build new rules or tweaking existing rules.
+This tool is best used from Visual Studio directly, as a powerful tool to simply refactor code by build new rules or tweaking existing rules.
 The rules use regular expressions and reflection on the X++ meta data.
 
 You are encouraged to contribute your own rules to the repository!
